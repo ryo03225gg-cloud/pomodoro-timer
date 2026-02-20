@@ -6,10 +6,31 @@
   <title>ポモドーロタイマー</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <main>
-    <h1>ポモドーロタイマー</h1>
-    <p>環境構築完了。ここから開発を進めます。</p>
+<body class="mode-work">
+  <main class="container">
+
+    <h1 class="app-title">Pomodoro</h1>
+
+    <div class="mode-label" id="modeLabel">作業中</div>
+
+    <div class="timer-wrapper">
+      <svg class="progress-ring" viewBox="0 0 220 220" aria-hidden="true">
+        <circle class="progress-ring__bg"
+          cx="110" cy="110" r="96" />
+        <circle class="progress-ring__fill" id="progressRing"
+          cx="110" cy="110" r="96"
+          transform="rotate(-90 110 110)" />
+      </svg>
+      <div class="time-display" id="timeDisplay">25:00</div>
+    </div>
+
+    <div class="session-label" id="sessionLabel">1 / 4 セット目</div>
+
+    <div class="controls">
+      <button class="btn btn-start" id="startPauseBtn">開始</button>
+      <button class="btn btn-reset" id="resetBtn">リセット</button>
+    </div>
+
   </main>
   <script src="script.js"></script>
 </body>
